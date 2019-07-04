@@ -47,7 +47,28 @@
 `heroku addons:create heroku-postgresql:hobby-dev`
 
 
-### Set up the database
+### Create database tables
+
+1 Install the pg module
+
+`npm install pg`
+
+2 Use psql to access the PostgreSQL 
+
+`heroku pg:psql`
+
+3 For each of the following scripts, copy the SQL contents into the console:
+
+* /server/bin/sql/fe_user.sql	
+* /server/bin/sql/question.sql	
+* /server/bin/sql/question_list_custom.sql	
+* /server/bin/sql/question_list_custom_question.sql	
+* /server/bin/sql/test.sql
+* /server/bin/sql/test_question.sql
+
+4 Verify that the tables were created.
+
+`\dt`
 
 ## To upload source to Heroku
 
