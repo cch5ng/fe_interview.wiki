@@ -10,6 +10,16 @@
 
 ## To create the Heroku application
 
+1 Log into Heroku from the cli.
+
+`heroku login`
+
+2 Create the Heroku application.
+
+`heroku create`
+
+3 
+
 ### Set up environment variables
 
 ## To provision the database
