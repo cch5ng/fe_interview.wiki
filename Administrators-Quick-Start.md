@@ -42,6 +42,11 @@
 
 ## To provision the database
 
+* Create the database for the application.
+
+`heroku addons:create heroku-postgresql:hobby-dev`
+
+
 ### Set up the database
 
 ## To upload source to Heroku
