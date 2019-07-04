@@ -27,7 +27,7 @@
 
 2 Click the application name. From **Settings**, click **Reveal Config Vars**.
 
-3 For each of the following variables, copy the string into the key input. Then populate the value. Click Add.
+3 For each of the following variables, copy the string into the key input. Then populate the value. Click **Add**.
 
   * API_ROOT
 
