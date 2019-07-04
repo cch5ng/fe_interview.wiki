@@ -23,19 +23,22 @@
 
 1 Open the applications dashboard from the browser.
 
-* https://dashboard.heroku.com/apps
+  * https://dashboard.heroku.com/apps
 
 2 Click the application name. From **Settings**, click **Reveal Config Vars**.
 
-3 For each of the following variables, populate the key and variable. Then click Add.
+3 For each of the following variables, copy the string into the key input. Then populate the value. Click Add.
 
   * API_ROOT
 
+    * For ex, if the application url is http://fe-interview.herokuapp.com, then the API_ROOT value should be http://fe-interview.herokuapp.com/api/
+
   * CLIENT_ROOT_PROD
+    * For ex, if the application url is http://fe-interview.herokuapp.com, then the API_ROOT value should be http://fe-interview.herokuapp.com/
 
   * JWT_SECRET
+    * This will be used as a salt to encrypt authentication strings. A complex string is recommended.
 
- 
 
 ## To provision the database
 
