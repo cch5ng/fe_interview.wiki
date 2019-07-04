@@ -1,14 +1,22 @@
+# Prerequisites
+
+* Node
+* npm
+* git/github
+* Heroku cli
+
+
 # Deploying the Application (Heroku)
 
-## Create the Heroku application
+## To create the Heroku application
 
 ### Set up environment variables
 
-## Provision the database
+## To provision the database
 
 ### Set up the database
 
-## Push Github Source to Heroku
+## To upload source to Heroku
 
 
 
