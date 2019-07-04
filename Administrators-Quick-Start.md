@@ -18,7 +18,15 @@
 
 `heroku create`
 
-3 
+3 Define environment variables for the Heroku application. Open the applications dashboard from the browser.
+
+* https://dashboard.heroku.com/apps
+
+4 Click the application name. From **Settings**, click **Reveal Config Vars**.
+
+
+
+
 
 ### Set up environment variables
 
