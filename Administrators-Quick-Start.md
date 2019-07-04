@@ -1,9 +1,9 @@
 # Prerequisites
 
-* Node
-* npm
+* Node (v8.12)
+* npm (v6.4.1)
 * git/github
-* Heroku cli
+* Heroku cli (https://devcenter.heroku.com/articles/heroku-cli)
 
 
 # Deploying the Application (Heroku)
