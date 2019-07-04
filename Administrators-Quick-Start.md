@@ -94,3 +94,11 @@ This process will upload the source to Heroku as well as update the latest npm d
 
 
 # Upgrading the Application 
+
+1 Log into Heroku from the cli.
+
+`heroku login`
+
+2 Push github master to the Heroku remote.
+
+`git push heroku master`
