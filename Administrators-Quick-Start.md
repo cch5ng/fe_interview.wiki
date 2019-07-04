@@ -70,8 +70,27 @@
 
 `\dt`
 
+### To seed the database
+
+1 Open the Heroku console.
+
+`heroku run bash`
+
+2 Run the seed script.
+
+```
+cd server
+node seed_db.js
+```
+
 ## To upload source to Heroku
 
+This process will upload the source to Heroku as well as update the latest npm dependencies.
+
+
+* Push github master to the Heroku remote.
+
+`git push heroku master`
 
 
 # Upgrading the Application 
