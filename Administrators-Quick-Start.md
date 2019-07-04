@@ -18,17 +18,24 @@
 
 `heroku create`
 
-3 Define environment variables for the Heroku application. Open the applications dashboard from the browser.
+
+### Set up environment variables
+
+1 Open the applications dashboard from the browser.
 
 * https://dashboard.heroku.com/apps
 
-4 Click the application name. From **Settings**, click **Reveal Config Vars**.
+2 Click the application name. From **Settings**, click **Reveal Config Vars**.
 
+3 For each of the following variables, populate the key and variable. Then click Add.
 
+  * API_ROOT
 
+  * CLIENT_ROOT_PROD
 
+  * JWT_SECRET
 
-### Set up environment variables
+ 
 
 ## To provision the database
 
