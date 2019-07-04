@@ -19,7 +19,7 @@
 `heroku create`
 
 
-### Set up environment variables
+### To set up environment variables
 
 1 Open the applications dashboard from the browser.
 
@@ -47,7 +47,7 @@
 `heroku addons:create heroku-postgresql:hobby-dev`
 
 
-### Create database tables
+### To create database tables
 
 1 Install the pg module
 
