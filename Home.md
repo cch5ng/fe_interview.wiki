@@ -35,3 +35,5 @@ Resources
 * https://stackoverflow.com/questions/44733986/how-to-run-procfile-with-multiple-commands-on-heroku
 
 * https://github.com/heroku/heroku-buildpack-nodejs/issues/385
+
+* https://devcenter.heroku.com/articles/multiple-environments
