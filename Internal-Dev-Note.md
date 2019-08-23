@@ -4,8 +4,10 @@
 
 2 To parse question content from .md to JS objects
 
-`cd server`
-`node test_md_to_json.js`
+```
+cd server
+node test_md_to_json.js
+```
 
 Result:
 
