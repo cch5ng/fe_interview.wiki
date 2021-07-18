@@ -17,3 +17,5 @@
 * readme: update the sources and also add a note that the data store could be purged at any time without warning
 
 * ability to send a push notification to everyone that the data store will be purged
+
+* update login to use some password-less version (like magic link or 3rd party login)
