@@ -2,6 +2,8 @@
 
 * update questions from h5bp source
 
+   * if update content, should probably also update the node version; not sure how you do that on heroku; is that updated with the updated proj json file
+
 * add questions for react
 
    * https://h5bp.org/Front-end-Developer-Interview-Questions/questions/css-questions/
