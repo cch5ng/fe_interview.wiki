@@ -8,6 +8,8 @@
 
    * https://h5bp.org/Front-end-Developer-Interview-Questions/questions/css-questions/
 
+      * general questions (about same count but content changed)
+
    * https://github.com/sudheerj/reactjs-interview-questions
 
    * https://ui.dev/react-interview-questions/
