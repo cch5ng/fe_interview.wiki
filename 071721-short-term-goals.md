@@ -21,3 +21,9 @@
 * ability to send a push notification to everyone that the data store will be purged
 
 * update login to use some password-less version (like magic link or 3rd party login)
+
+------
+
+resc
+
+* https://stackoverflow.com/questions/46728176/heroku-update-node-to-latest-version
